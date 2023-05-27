@@ -1,3 +1,7 @@
+**AWS shared responsibility model**
+
+![image](https://github.com/xXxFG/aws/assets/116865137/129a4335-b6a4-4af6-a6f1-a696cadf6a78)
+
 **Tools**
 
 * AWS Cost Explorer - Visualize, understand, and manage your AWS costs and usage over time
