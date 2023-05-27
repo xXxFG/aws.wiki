@@ -1,3 +1,12 @@
+**AWS Well-Architected Framework**
+
+* Operational excellence - support development and run workloads effectively, improve supporting processes and procedures to deliver business value
+* Security - ability to protect data, systems, and assets
+* Reliability - ability of a workload to perform its intended function correctly and consistently
+* Performance efficiency - ability to use computing resources efficiently to meet system requirements
+* Cost optimization - ability to run systems to deliver business value at the lowest price point
+* Sustainability - reduce resource usage
+
 **AWS shared responsibility model**
 
 ![image](https://github.com/xXxFG/aws/assets/116865137/129a4335-b6a4-4af6-a6f1-a696cadf6a78)
