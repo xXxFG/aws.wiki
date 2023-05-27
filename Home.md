@@ -10,7 +10,7 @@
 * Amazon Athena - Analyze petabyte-scale data, Run queries on S3, on premises, or on other clouds
 * Amazon Kinesis - Collect, process, and analyze real-time video and data streams
 
-**Compute **
+**Compute**
 
 * AWS Batch - Batch processing, ML model training, and analysis at any scale
 * AWS Elastic Beanstalk - Deploy scalable web applications in minutes without the complexity of provisioning and managing underlying infrastructure
